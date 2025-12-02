@@ -1,4 +1,3 @@
-add .
 import 'package:flutter/material.dart';
 import 'home.page.dart'; // import the home page
 
